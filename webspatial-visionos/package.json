@@ -16,13 +16,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@google/model-viewer": "^4.0.0",
     "@webspatial/core-sdk": "^0.1.16",
     "@webspatial/react-sdk": "^0.1.16",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.4.0",
-    "three": "^0.170.0",
     "tldraw": "^4.1.2"
   },
   "devDependencies": {
